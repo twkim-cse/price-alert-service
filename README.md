@@ -2,6 +2,14 @@
 
 상품 가격을 추적하고 원하는 조건에 맞춰 알림을 제공하는 서비스입니다.
 
+## 팀원 (Contributors)
+
+- 김태우 ([@twkim-cse](https://github.com/twkim-cse))
+- Minyoung Kang ([@alsdud-k](https://github.com/alsdud-k))
+- ljjun8453 ([@ljjun8453](https://github.com/ljjun8453))
+
+> 이 저장소는 원본 팀 프로젝트([alsdud-k/price-alert-service](https://github.com/alsdud-k/price-alert-service))의 커밋 이력을 그대로 보존한 개인 보관용 사본입니다.
+
 ## 기술 스택
 
 - 프론트엔드: React Native, Expo, React Navigation
